@@ -42,7 +42,7 @@ No build tools or package installations are required:
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/<your-username>/<your-repo>.git
+   git clone https://github.com/funy-music/show-text.git
    ```
 2. Open `index.html` directly in any modern web browser (Chrome, Edge, Safari, Firefox), or deploy it straight to **GitHub Pages**, **Vercel**, or **Netlify**.
 
